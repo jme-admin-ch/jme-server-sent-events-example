@@ -5,6 +5,12 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project follows
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [11.25.1] - 2026-11-30
+
+### Dependencies
+- **@types/node**: 26.6.10 → 26.6.11 (patch)
+- **@quadrel-enterprise-ui/framework**: 21.30.1 → 21.30.2 (patch)
+
 ## [11.25.0] - 2026-11-29
 
 ### Dependencies
