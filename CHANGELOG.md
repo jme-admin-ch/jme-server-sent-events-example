@@ -5,6 +5,13 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project follows
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [11.27.0] - 2026-12-03
+
+### Dependencies
+- **org.codehaus.mojo:exec-maven-plugin**: 3.7.0 → 3.8.0 (minor)
+- **ch.admin.bit.jeap:jeap-spring-boot-parent**: 41.45.1 → 41.46.0 (minor)
+- **ch.admin.bit.jeap:jeap-oauth-mock-server**: 11.22.0 → 11.24.0 (minor)
+
 ## [11.26.1] - 2026-12-02
 
 ### Dependencies
