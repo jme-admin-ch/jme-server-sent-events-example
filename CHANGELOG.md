@@ -5,6 +5,13 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project follows
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [12.2.0] - 2026-12-05
+
+### Dependencies
+- **ch.admin.bit.jeap:jeap-spring-boot-parent**: 42.0.0 → 42.2.0 (minor)
+- **com.microsoft.playwright:playwright**: 1.65.1 → 1.65.2 (patch)
+- **@quadrel-enterprise-ui/framework**: 21.32.1 → 21.33.0 (minor)
+
 ## [12.1.0] - 2026-12-04
 
 ### Dependencies
