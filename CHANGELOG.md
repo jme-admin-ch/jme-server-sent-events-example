@@ -5,6 +5,12 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project follows
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [12.4.0] - 2026-12-09
+
+### Dependencies
+- **ch.admin.bit.jeap:jeap-spring-boot-parent**: 42.3.1 → 42.5.0 (minor)
+- **ch.admin.bit.jeap:jeap-oauth-mock-server**: 12.1.0 → 12.2.0 (minor)
+
 ## [12.3.0] - 2026-12-09
 
 ### Dependencies
