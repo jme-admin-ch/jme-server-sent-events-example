@@ -5,6 +5,15 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project follows
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [12.6.0] - 2026-12-11
+
+### Dependencies
+- **ch.admin.bit.jeap:jeap-spring-boot-parent**: 42.6.0 → 42.6.1 (patch)
+- **typescript-eslint**: 8.74.0 → 8.75.0 (minor)
+- **@typescript-eslint/parser**: 8.74.0 → 8.75.0 (minor)
+- **@typescript-eslint/eslint-plugin**: 8.74.0 → 8.75.0 (minor)
+- **@quadrel-enterprise-ui/framework**: 21.35.0 → 21.36.1 (minor)
+
 ## [12.5.0] - 2026-12-10
 
 ### Dependencies
