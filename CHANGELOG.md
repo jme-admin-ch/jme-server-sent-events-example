@@ -5,6 +5,13 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project follows
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [12.7.0] - 2026-12-12
+
+### Dependencies
+- **ch.admin.bit.jeap:jeap-spring-boot-parent**: 42.6.1 → 42.7.0 (minor)
+- **eslint-config-prettier**: 10.1.9 → 10.2.0 (minor)
+- **@quadrel-enterprise-ui/framework**: 21.36.1 → 21.38.0 (minor)
+
 ## [12.6.0] - 2026-12-11
 
 ### Dependencies
