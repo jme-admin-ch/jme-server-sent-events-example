@@ -5,6 +5,12 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project follows
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [12.7.1] - 2026-12-13
+
+### Dependencies
+- **zone.js**: 0.16.3 → 0.16.4 (patch)
+- **@quadrel-enterprise-ui/framework**: 21.38.0 → 21.38.1 (patch)
+
 ## [12.7.0] - 2026-12-12
 
 ### Dependencies
