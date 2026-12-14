@@ -5,6 +5,13 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project follows
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [12.8.0] - 2026-12-14
+
+### Dependencies
+- **ch.admin.bit.jeap:jeap-oauth-mock-server**: 12.3.0 → 12.4.0 (minor)
+- **@types/node**: 26.6.11 → 26.6.12 (patch)
+- **@quadrel-enterprise-ui/auth**: 21.2.0 → 21.3.1 (minor)
+
 ## [12.7.1] - 2026-12-13
 
 ### Dependencies
