@@ -5,6 +5,11 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project follows
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [14.1.0] - 2026-12-23
+
+### Dependencies
+- **parse5** (jme-server-sent-events-scs-ui, jme-server-sent-events-secure-scs-ui, transitive): 8.1.0 → 8.1.1 (patch)
+
 ## [14.0.0] - 2026-12-22
 
 ### Dependencies
