@@ -5,6 +5,13 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project follows
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [15.1.0] - 2026-12-25
+
+### Dependencies
+- **typescript-eslint**: 8.76.0 → 8.77.0 (minor)
+- **@typescript-eslint/parser**: 8.76.0 → 8.77.0 (minor)
+- **@typescript-eslint/eslint-plugin**: 8.76.0 → 8.77.0 (minor)
+
 ## [15.0.0] - 2026-12-24
 
 ### Dependencies
