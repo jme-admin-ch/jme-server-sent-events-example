@@ -5,6 +5,16 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project follows
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [16.0.0] - 2026-12-30
+
+### Dependencies
+- **ch.admin.bit.jeap:jeap-spring-boot-parent**: 44.2.0 → 44.5.0 (minor)
+- **ch.admin.bit.jeap:jeap-oauth-mock-server**: 14.1.0 → 14.2.0 (minor)
+- **com.fasterxml.uuid:java-uuid-generator**: 5.2.0 → 5.2.1 (patch)
+- **jest-preset-angular**: 17.0.3 → 18.0.0 (major)
+- **deepmerge-ts**: 8.0.3 → 9.0.0 (major)
+- **ajv**: 8.20.0 → 8.21.0 (minor)
+
 ## [15.1.0] - 2026-12-25
 
 ### Dependencies
