@@ -5,6 +5,15 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project follows
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [16.2.0] - 2027-01-01
+
+### Dependencies
+- **ch.admin.bit.jeap:jeap-spring-boot-parent**: 44.6.1 → 44.7.0 (minor)
+- **ch.admin.bit.jeap:jeap-oauth-mock-server**: 14.3.1 → 14.4.0 (minor)
+- **typescript-eslint**: 8.77.0 → 8.79.0 (minor)
+- **@typescript-eslint/parser**: 8.77.0 → 8.79.0 (minor)
+- **@typescript-eslint/eslint-plugin**: 8.77.0 → 8.79.0 (minor)
+
 ## [16.1.0] - 2026-12-31
 
 ### Dependencies
